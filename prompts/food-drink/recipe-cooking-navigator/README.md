@@ -1,6 +1,6 @@
 # レシピ調理ナビ：ChatGPT Project パッケージ v2
 
-**対象は [Android公開版 v0.2.1](https://github.com/kapioka/recipe-cooking-navigator/releases/tag/v0.2.1) の Recipe / Feedback 2.0.0 です。** 旧形式 v1 はアプリが自動変換しません。
+**対象は [Android公開版 v0.2.7](https://github.com/kapioka/recipe-cooking-navigator/releases/tag/v0.2.7) の Recipe / Feedback 2.0.0（v0.2.1と同じ形式） です。** 旧形式 v1 はアプリが自動変換しません。
 
 ## まず取り込みだけ試す
 
@@ -17,7 +17,7 @@
 3. 「豚の生姜焼きを2人分。取り込み用レシピを作って」と依頼します。返答をアプリで開き、プレビューを確認してから保存します。
 4. 好みを使う場合だけ [好みテンプレート](cooking-profile.md) を自分用にコピーし、`profile_kind: user_profile` と `status: active` を設定して追加します。単発の評価は好みの設定に自動反映しません。
 
-アプリ側の [Recipe / Feedback 仕様](https://github.com/kapioka/recipe-cooking-navigator/tree/v0.2.1/schemas) が正本。ここに同梱するv2 Schemaは配布版タグからのコピーです。旧資料は[旧公開版の履歴](https://github.com/kapioka/ai-prompt-library/tree/153bc276a489e413ea3734a700234db8aa976f97/prompts/food-drink/recipe-cooking-navigator)を参照してください。
+アプリ側の [Recipe / Feedback 仕様](https://github.com/kapioka/recipe-cooking-navigator/tree/v0.2.7/schemas) が正本。ここに同梱するv2 Schemaは配布版タグからのコピーです。旧資料は[旧公開版の履歴](https://github.com/kapioka/ai-prompt-library/tree/153bc276a489e413ea3734a700234db8aa976f97/prompts/food-drink/recipe-cooking-navigator)を参照してください。
 
 ## ライセンス
 
