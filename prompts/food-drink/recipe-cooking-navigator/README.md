@@ -21,4 +21,4 @@
 
 ## ライセンス
 
-このパッケージの利用条件は[リポジトリのライセンス](../../../LICENSE)を参照してください。原本由来のSchema・サンプルは[アプリのライセンス](https://github.com/kapioka/recipe-cooking-navigator/blob/v0.2.1/LICENSE)に従います。
+このパッケージの利用条件は[リポジトリのライセンス](../../../LICENSE)を参照してください。原本由来のSchema・サンプルは[同梱の Apache 2.0 ライセンス](LICENSE-Recipe-Cooking-Navigator)および[NOTICE](NOTICE-Recipe-Cooking-Navigator)に従います。
