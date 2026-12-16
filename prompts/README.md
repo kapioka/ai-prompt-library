@@ -23,6 +23,9 @@
 - [英会話スピーキングトレーナー — ChatGPT Project Package](language-learning/english-speaking-trainer/README.md)  
   答えを先に見せず、Speaking First、段階的ヒント、重要表現の再利用、Retrieval Practiceを重視して、英語を必要な場面で即座に口から出す力を鍛えるChatGPT Project向けパッケージ。
 
+- [英会話の先生｜音声レッスンと次回メモ](language-learning/english-voice-coach.md)  
+  先生から一問ずつ話しかける音声英会話。効いた助けを短いメモに残して次回の練習へ。外部連携不要。
+
 ### 自己理解・自己再発見
 
 - [自己再発見・自己理解プロンプト集 — 12領域・48種類](self-understanding/self-rediscovery-48-prompts.md)  
