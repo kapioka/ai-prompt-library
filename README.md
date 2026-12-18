@@ -6,6 +6,11 @@ ChatGPTやその他のAIツールで再利用できる、日本語中心の公�
 
 ## Prompts
 
+### 調査・検証
+
+- [AIを替えても使える｜判断と検証のプロンプト](prompts/research/portable-reasoning-and-verification.md)  
+  普段は短く、判断を変えるところだけ検証。未解決の論点を別のAIへ持ち運べる単一プロンプト。
+
 ### 個別株・企業分析
 
 - [日本株 企業業績・ファンダメンタル分析 — ChatGPT Project Package](prompts/equity-analysis/japanese-company-fundamental-analyzer/README.md)  
