@@ -8,8 +8,8 @@
 
 ### 調査・検証
 
-- [AIを替えても使える｜判断と検証のプロンプト](research/portable-reasoning-and-verification.md)  
-  普段は短く、判断を変えるところだけ検証。未解決の論点を別のAIへ持ち運べる単一プロンプト。
+- [AIを替えても使える｜判断と検証の運用手順](research/portable-reasoning-and-verification.md)  
+  検証の深さを調整し、未解決の論点を別のAIへ引き継ぐ完全版。導入・復元手順と移行テスト・採点表付き。
 
 ### 個別株・企業分析
 
