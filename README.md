@@ -6,11 +6,6 @@ ChatGPTやその他のAIツールで再利用できる、日本語中心の公�
 
 ## Prompts
 
-### 調査・検証
-
-- [AIを替えても使える｜判断と検証の運用手順](prompts/research/portable-reasoning-and-verification.md)  
-  検証の深さを調整し、未解決の論点を別のAIへ引き継ぐ完全版。導入・復元手順と移行テスト・採点表付き。
-
 ### 個別株・企業分析
 
 - [日本株 企業業績・ファンダメンタル分析 — ChatGPT Project Package](prompts/equity-analysis/japanese-company-fundamental-analyzer/README.md)  
@@ -20,16 +15,11 @@ ChatGPTやその他のAIツールで再利用できる、日本語中心の公�
 
 - [週次グローバル市場モニター](prompts/market-analysis/weekly-global-market-monitor.md)  
   世界の主要株式4地域とVIX、米10年金利、DXY、HYG、金、原油を横断し、市場レジーム、急変リスク、Compression、レジーム転換、Cycle、地域順位を週次評価します。Exact Quantが利用できない場合も、定義済みRobust Fallbackでレポートを完成させる設計です。
-- [投資統合ダッシュボード — Muse移植キット](prompts/market-analysis/investment-dashboard-muse/README.md)  
-  PC／Python向け週次グローバル市場モニターの発展版。週次市場分析に日次の投資信託買い増し条件チェック、永続ダッシュボード、定期ジョブを統合するMuse向け仕様キット。監視ファンドは利用者が登録します。
 
 ### 言語学習
 
 - [英会話スピーキングトレーナー — ChatGPT Project Package](prompts/language-learning/english-speaking-trainer/README.md)  
   Speaking First、段階的ヒント、重要表現の再利用、Retrieval Practiceを重視し、必要な場面で英語を即座に口から出せる状態を目指すChatGPT Project向けパッケージです。
-
-- [英会話の先生｜音声レッスンと次回メモ](prompts/language-learning/english-voice-coach.md)  
-  先生から一問ずつ話しかける音声英会話。効いた助けを短いメモに残して次回の練習へ。外部連携不要。
 
 ### 自己理解・自己再発見
 
@@ -44,10 +34,10 @@ ChatGPTやその他のAIツールで再利用できる、日本語中心の公�
 - [ボトル・ラベルから楽しむ酒類ガイド](prompts/food-drink/bottle-label-drink-guide.md)  
   ワイン、日本酒、ウイスキー、焼酎のボトルやラベル画像から商品を識別し、酒類別の星評価、初心者向け解説、料理との相性、飲み方、条件を満たす場合は雑誌風の商品紹介画像まで生成するプロンプトです。
 
-### ゲーム・ゲーミングツール
+### エージェント運用
 
-- [Apex ダッシュボード — Muse公開仕様キット](prompts/gaming/apex-dashboard/README.md)  
-  Museを使い、Apex Legendsの現在・次のマップ、残り時間、ミックステープのモード種別、お気に入り通知、公式アップデートをゲーム外で手軽に確認するための非公式ファンメイドツールの仕様・再実装キットです。リポジトリ共通のCC0 1.0 Universalを適用します。
+- [Muse運用ルール集 — バカにならないための13項目](prompts/agent-operations/muse-operations-rules.md)  
+  終了登録簿、プレイブック分離、週次メモリチェックなど、個人エージェントを長く使っても劣化させない運用ルール。新しいMuseに最初に読ませる想定。
 
 すべてのプロンプトは [プロンプト一覧](prompts/README.md) から確認できます。
 
