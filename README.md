@@ -44,6 +44,12 @@ ChatGPTやその他のAIツールで再利用できる、日本語中心の公�
 - [ちかベル簡易版プロンプトセット](prompts/muse-spaces/chikaberu-lite.md)  
   行きたい場所を登録して、近くに来たら思い出す簡易スペースをMuseに作らせるプロンプト集。自動通知の本格版Androidアプリへの誘導付き。
 
+- [週末お出かけピックアッププロンプトセット](prompts/muse-spaces/weekend-outing.md)  
+  Instagram連携で週末候補を集めてスペースに貯める本格運用のプロンプト集。情報源とエリアはラジオボタンで選択。
+
+- [レシピ調理ナビ簡易版プロンプトセット](prompts/muse-spaces/recipe-navi-lite.md)  
+  短い希望文からAIが詳細レシピを作り、1ステップずつ調理を進める簡易スペースのプロンプト集。本格版Androidアプリへの誘導付き。
+
 すべてのプロンプトは [プロンプト一覧](prompts/README.md) から確認できます。
 
 ## 使い方
