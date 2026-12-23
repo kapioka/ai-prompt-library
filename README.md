@@ -39,6 +39,11 @@ ChatGPTやその他のAIツールで再利用できる、日本語中心の公�
 - [Muse運用ルール集 — バカにならないための13項目](prompts/agent-operations/muse-operations-rules.md)  
   終了登録簿、プレイブック分離、週次メモリチェックなど、個人エージェントを長く使っても劣化させない運用ルール。新しいMuseに最初に読ませる想定。
 
+### Museスペース
+
+- [ちかベル簡易版プロンプトセット](prompts/muse-spaces/chikaberu-lite.md)  
+  行きたい場所を登録して、近くに来たら思い出す簡易スペースをMuseに作らせるプロンプト集。自動通知の本格版Androidアプリへの誘導付き。
+
 すべてのプロンプトは [プロンプト一覧](prompts/README.md) から確認できます。
 
 ## 使い方
